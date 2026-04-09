@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daftar Pustaka - DRAGONICA</title>
+    <!-- Menggunakan Tailwind CSS untuk styling yang cepat dan rapi -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif'],
+                    },
+                    colors: {
+                        dragon: {
+                            light: '#fce4ec',
+                            DEFAULT: '#d81b60', // Warna khas buah naga
+                            dark: '#880e4f',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #fcfcfc;
+            background-image: radial-gradient(#fce4ec 1px, transparent 1px);
+            background-size: 20px 20px;
+        }
+    </style>
+</head>
+<body class="text-gray-800 antialiased min-h-screen flex flex-col">
+
+    <!-- Header Section -->
+    <header class="bg-dragon text-white shadow-md py-8 rounded-b-3xl">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <h1 class="text-3xl md:text-4xl font-bold mb-2">Daftar Pustaka Referensi</h1>
+            <p class="text-dragon-light text-lg">Inovasi DRAGONICA: Fortified Fruit Leather Berbasis Kulit Buah Naga</p>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-grow max-w-4xl mx-auto px-4 py-8 w-full">
+        
+        <div class="bg-white rounded-2xl shadow-sm border border-gray-100 p-6 md:p-8 space-y-8">
+            <p class="text-gray-600 mb-6 text-center md:text-left">
+                Berikut adalah kumpulan literatur dan jurnal ilmiah yang mendukung klaim data pada infografis DRAGONICA, disusun berdasarkan topik pembahasan:
+            </p>
+
+            <!-- Kategori 1 -->
+            <section>
+                <h2 class="text-xl font-semibold text-dragon-dark mb-4 pb-2 border-b-2 border-dragon-light flex items-center gap-2">
+                    <span class="bg-dragon text-white w-8 h-8 rounded-full flex items-center justify-center text-sm">1</span>
+                    Data Limbah dan Persentase Kulit Buah Naga
+                </h2>
+                <ul class="space-y-4 list-none pl-2 md:pl-10">
+                    <li class="relative before:content-['•'] before:absolute before:-left-6 before:text-dragon before:text-2xl before:leading-none">
+                        <strong>Ide, P. (2009).</strong> <em>Health Secret of Dragon Fruit</em>. Jakarta: Elex Media Komputindo.
+                    </li>
+                    <li class="relative before:content-['•'] before:absolute before:-left-6 before:text-dragon before:text-2xl before:leading-none">
+                        <strong>Saati, E. A. (2009).</strong> Eksplorasi Pigmen Antosianin Bahan Alam Pengganti Rhodamin B. <em>Jurnal Teknik Industri</em>, 10(2), 124-131. <br>
+                        <span class="text-sm text-gray-500 block mt-1">(Mendukung data persentase 30-35% berat kulit buah naga yang terbuang).</span>
+                    </li>
+                </ul>
+            </section>
+
+            <!-- Kategori 2 -->
+            <section>
+                <h2 class="text-xl font-semibold text-dragon-dark mb-4 pb-2 border-b-2 border-dragon-light flex items-center gap-2">
+                    <span class="bg-dragon text-white w-8 h-8 rounded-full flex items-center justify-center text-sm">2</span>
+                    Kandungan Antioksidan & Serat
+                </h2>
+                <ul class="space-y-4 list-none pl-2 md:pl-10">
+                    <li class="relative before:content-['•'] before:absolute before:-left-6 before:text-dragon before:text-2xl before:leading-none">
+                        <strong>Nurliyana, R., Zahir, S., Suleiman, M., Aisyah, M. R., & Kamarul Rahim, K. (2010).</strong> Antioxidant study of pulps and peels of dragon fruits: a comparative study. <em>International Food Research Journal</em>, 17(2), 367-375.
+                    </li>
+                    <li class="relative before:content-['•'] before:absolute before:-left-6 before:text-dragon before:text-2xl before:leading-none">
+                        <strong>Wu, L. C., Hsu, H. W., Chen, Y. C., Chiu, C. C., Lin, Y. I., & Ho, J. A. (2006).</strong> Antioxidant and antiproliferative activities of red pitaya. <em>Food Chemistry</em>, 95(2), 319-327.
+                    </li>
+                    <li class="relative before:content-['•'] before:absolute before:-left-6 before:text-dragon before:text-2xl before:leading-none">
+                        <strong>Apri, T., dkk. (2021).</strong> Quality improvement of feed chemical composition with the addition of dragon fruit skin flour. <em>Jurnal Riset dan Inovasi Peternakan</em>, 5(2). <br>
+                        <span class="text-sm text-gray-500 block mt-1">(Mendukung analisis proksimat tingginya kandungan serat kulit buah naga kering).</span>
+                    </li>
+                </ul>
+            </section>
+
+            <!-- Kategori 3 -->
+            <section>
+                <h2 class="text-xl font-semibold text-dragon-dark mb-4 pb-2 border-b-2 border-dragon-light flex items-center gap-2">
+                    <span class="bg-dragon text-white w-8 h-8 rounded-full flex items-center justify-center text-sm">3</span>
+                    Inovasi & Proses Pembuatan Fruit Leather
+                </h2>
+                <ul class="space-y-4 list-none pl-2 md:pl-10">
+                    <li class="relative before:content-['•'] before:absolute before:-left-6 before:text-dragon before:text-2xl before:leading-none">
+                        <strong>Ariadianti, D., dkk. (2015).</strong> Formulasi dan Penentuan Umur Simpan Fruit Leather Mangga dengan Penambahan Kulit Buah Naga Merah. <em>Jurnal Teknologi Pertanian</em>, 16(3), 179-194.
+                    </li>
+                    <li class="relative before:content-['•'] before:absolute before:-left-6 before:text-dragon before:text-2xl before:leading-none">
+                        <strong>Kusumaningtyas, R. N., dkk. (2022).</strong> Aktivitas Antioksidan dan Karakteristik Kimia Fruit Leather Buah Naga Merah. <em>Jurnal Teknologi Agro-Industri</em>, 9(1), 1-13.
+                    </li>
+                    <li class="relative before:content-['•'] before:absolute before:-left-6 before:text-dragon before:text-2xl before:leading-none">
+                        <strong>Jannah, K., Dwiani, A., & Rahman, S. (2019).</strong> Pembuatan Fruit Leather dengan Campuran Buah Naga Merah dan Buah Pisang Kepok. <em>Pro Food</em>, 5(1), 414–419.
+                    </li>
+                </ul>
+            </section>
+
+            <!-- Kategori 4 -->
+            <section>
+                <h2 class="text-xl font-semibold text-dragon-dark mb-4 pb-2 border-b-2 border-dragon-light flex items-center gap-2">
+                    <span class="bg-dragon text-white w-8 h-8 rounded-full flex items-center justify-center text-sm">4</span>
+                    Isu Kesehatan Terkini
+                </h2>
+                <ul class="space-y-4 list-none pl-2 md:pl-10">
+                    <li class="relative before:content-['•'] before:absolute before:-left-6 before:text-dragon before:text-2xl before:leading-none">
+                        <strong>World Health Organization (WHO). (2015).</strong> <em>Guideline: Sugars intake for adults and children</em>. Geneva: World Health Organization. <br>
+                        <span class="text-sm text-gray-500 block mt-1">(Standar global pembatasan gula untuk mencegah obesitas).</span>
+                    </li>
+                    <li class="relative before:content-['•'] before:absolute before:-left-6 before:text-dragon before:text-2xl before:leading-none">
+                        <strong>Kementerian Kesehatan Republik Indonesia. (2014).</strong> <em>Pedoman Gizi Seimbang</em>. Jakarta: Kementerian Kesehatan RI.
+                    </li>
+                </ul>
+            </section>
+
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-100 text-gray-500 text-center py-6 mt-8 text-sm">
+        <p>Disusun sebagai lampiran untuk infografis karya: <strong>Aulia Rahma Hanum (Universitas Negeri Malang)</strong></p>
+    </footer>
+
+</body>
+</html>
